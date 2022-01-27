@@ -1,2 +1,2 @@
-# Welcome to the ArmCord wiki!    
+# Welcome to the ArmCord Docs!    
 **WIP**
