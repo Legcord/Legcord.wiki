@@ -1,2 +1,2 @@
-# Welcome to the ArmCord Docs!    
+# Welcome to the Legcord Docs!    
 **WIP**
