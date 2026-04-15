@@ -44,7 +44,7 @@ Uses Legcord’s custom restrictive CSP policy.
 
 #### `none`
 
-Disables CSP restrictions entirely. This was the default pre v1.2.3.
+Disables CSP restrictions entirely. As of v1.2.3, this is still default but we're slowly migrating to defaulting to the `strict` option.
 
 **Best for:** Power users who need maximum compatibility.
 
